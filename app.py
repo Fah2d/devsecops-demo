@@ -4,8 +4,7 @@ app = Flask(__name__)
 
 
 def add(a, b):
-    """Tiny function so we have something to unit test."""
-    return a - b
+    return a + b
 
 
 @app.get("/")
