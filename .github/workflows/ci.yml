@@ -1,15 +1,13 @@
-# The name you see on GitHub
 name: CI Pipeline
 
-# WHEN to run: every time code is uploaded to main
 on:
   push:
     branches: [main]
 
-# WHAT to do
+
 jobs:
   test:
-    runs-on: ubuntu-latest      # GitHub lends us a computer
+    runs-on: ubuntu-latest      
 
     steps:
       - name: Get the code
